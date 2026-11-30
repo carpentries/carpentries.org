@@ -16,7 +16,7 @@ This Giving Tuesday, we celebrate the global community that makes The Carpentrie
 
 As we look towards our next chapter, I invite you to help sustain what we have built together and invest in the possibilities of tomorrow.
 
-<!-- TODO: EMBED GIVING TUESDAY VIDEO HERE -->
+<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/IJArGxtteM0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 
 **[Invest in The Carpentries' Future](https://www.zeffy.com/en-US/donation-form/donate-to-make-a-difference-7497?utm_source=website)**
 
